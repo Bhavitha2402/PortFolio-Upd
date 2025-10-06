@@ -9,7 +9,7 @@ const Projects = () => {
 
   const projects = [
     {
-      title: "PortFolio",
+      title: "PureCity",
       description: "AI & sensor-powered waste management app with citizen reporting, recycling marketplace, and live tracking for cleaner cities.",
       technologies: ["React", "Node.js", "JavaScript"],
       icon: Globe,
@@ -108,7 +108,7 @@ const Projects = () => {
 
                 {/* Action Buttons */}
                 <div className="flex gap-4">
-                  {project.title === "PortFolio" ? (
+                  {project.title === "PureCity" ? (
                     <>
                       <motion.button
                         whileHover={{ scale: 1.05 }}
